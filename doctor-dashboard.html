@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - MediCare Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1>MediCare  Doctor Panel</h1>
+        <div class="nav-links">
+            <button onclick="Storage.logout()" class="btn btn-danger" style="color:white; padding:0.5rem 1rem;">Logout</button>
+        </div>
+    </nav>
+    <div class="container">
+        <h2 style="margin-bottom: 2rem;">Welcome, Dr. <span id="doctorName">Doctor</span> 🩺</h2>
+        <div class="card">
+            <h3>Your Assigned Appointments (Read-Only)</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr><th>Patient Name</th><th>Scheduled Date</th><th>Status</th></tr>
+                    </thead>
+                    <tbody id="docAppointmentsList"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
